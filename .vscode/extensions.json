@@ -1,5 +1,7 @@
 {
-  "recommendations": [
-    "google.google-antigravity"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }

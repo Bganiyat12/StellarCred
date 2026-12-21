@@ -14,7 +14,6 @@ coverage
 # Local settings
 .soroban
 .stellar
-.env.local
 
 # Deployment artifacts (local; use git for version control)
 deployment-manifests/
@@ -41,3 +40,4 @@ services/indexer/perf/pgbench-report.json
 
 # Soroban writes an Env snapshot per fuzz case; these are build output
 contracts/test_support/test_snapshots/
+config.bat

@@ -94,7 +94,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup",
+    "build": "node init && tsup",
     "test": "vitest run",
     "test:integration": "vitest run test/integration.test.ts",
     "test:retry": "vitest run src/submit-retry.test.ts",
